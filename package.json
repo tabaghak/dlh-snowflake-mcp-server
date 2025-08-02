@@ -1,0 +1,35 @@
+{
+  "name": "dlh-snowflake-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for Snowflake database integration with eternalbrowser authentication",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "dlh-snowflake-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc && node build/index.js",
+    "clean": "if exist build rmdir /s /q build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "snowflake",
+    "database",
+    "sql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.16.0",
+    "snowflake-sdk": "^2.1.3",
+    "zod": "^3.25.76"
+  }
+}
